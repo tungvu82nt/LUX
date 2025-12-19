@@ -1,0 +1,22 @@
+{
+  "dependencies": {
+    "express": "^5.2.1",
+    "puppeteer": "^24.33.0"
+  },
+  "name": "dior-clone",
+  "version": "1.0.0",
+  "description": "🛍️ Full-stack e-commerce platform clone của Christian Dior Couture website.",
+  "main": "check-env.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "playwright": "^1.57.0"
+  }
+}

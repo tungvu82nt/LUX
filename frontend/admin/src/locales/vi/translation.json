@@ -1,0 +1,228 @@
+{
+  "header": {
+    "dashboard": "Bảng điều khiển",
+    "products": "Sản phẩm",
+    "categories": "Danh mục",
+    "orders": "Đơn hàng",
+    "users": "Người dùng",
+    "settings": "Cài đặt",
+    "logout": "Đăng xuất",
+    "notifications": "Thông báo",
+    "profile": "Hồ sơ"
+  },
+  "dashboard": {
+    "title": "Bảng điều khiển",
+    "overview": "Tổng quan",
+    "stats": {
+      "total_products": "Tổng sản phẩm",
+      "total_categories": "Tổng danh mục",
+      "total_orders": "Tổng đơn hàng",
+      "total_users": "Tổng người dùng",
+      "total_revenue": "Tổng doanh thu"
+    },
+    "recent_orders": "Đơn hàng gần đây",
+    "top_products": "Sản phẩm bán chạy",
+    "sales_chart": "Biểu đồ doanh thu"
+  },
+  "products": {
+    "title": "Quản lý sản phẩm",
+    "add_product": "Thêm sản phẩm",
+    "edit_product": "Sửa sản phẩm",
+    "delete_product": "Xóa sản phẩm",
+    "product_list": "Danh sách sản phẩm",
+    "product_details": "Chi tiết sản phẩm",
+    "fields": {
+      "name": "Tên sản phẩm",
+      "description": "Mô tả",
+      "price": "Giá",
+      "category": "Danh mục",
+      "stock": "Kho hàng",
+      "images": "Hình ảnh",
+      "colors": "Màu sắc",
+      "sizes": "Kích thước",
+      "is_featured": "Đặc sắc",
+      "is_active": "Kích hoạt"
+    },
+    "actions": {
+      "save": "Lưu",
+      "cancel": "Hủy",
+      "delete": "Xóa"
+    },
+    "success": {
+      "created": "Sản phẩm đã được tạo thành công",
+      "updated": "Sản phẩm đã được cập nhật thành công",
+      "deleted": "Sản phẩm đã được xóa thành công"
+    },
+    "error": {
+      "create_failed": "Không thể tạo sản phẩm",
+      "update_failed": "Không thể cập nhật sản phẩm",
+      "delete_failed": "Không thể xóa sản phẩm"
+    }
+  },
+  "categories": {
+    "title": "Quản lý danh mục",
+    "add_category": "Thêm danh mục",
+    "edit_category": "Sửa danh mục",
+    "delete_category": "Xóa danh mục",
+    "category_list": "Danh sách danh mục",
+    "category_details": "Chi tiết danh mục",
+    "fields": {
+      "name": "Tên danh mục",
+      "description": "Mô tả",
+      "parent_category": "Danh mục cha",
+      "slug": "Slug",
+      "is_active": "Kích hoạt"
+    },
+    "actions": {
+      "save": "Lưu",
+      "cancel": "Hủy",
+      "delete": "Xóa"
+    },
+    "success": {
+      "created": "Danh mục đã được tạo thành công",
+      "updated": "Danh mục đã được cập nhật thành công",
+      "deleted": "Danh mục đã được xóa thành công"
+    },
+    "error": {
+      "create_failed": "Không thể tạo danh mục",
+      "update_failed": "Không thể cập nhật danh mục",
+      "delete_failed": "Không thể xóa danh mục"
+    }
+  },
+  "orders": {
+    "title": "Quản lý đơn hàng",
+    "order_list": "Danh sách đơn hàng",
+    "order_details": "Chi tiết đơn hàng",
+    "fields": {
+      "order_number": "Số đơn hàng",
+      "customer_name": "Tên khách hàng",
+      "customer_email": "Email khách hàng",
+      "customer_phone": "Số điện thoại",
+      "shipping_address": "Địa chỉ giao hàng",
+      "billing_address": "Địa chỉ thanh toán",
+      "order_date": "Ngày đặt hàng",
+      "total_amount": "Tổng tiền",
+      "payment_status": "Trạng thái thanh toán",
+      "shipping_status": "Trạng thái giao hàng",
+      "order_notes": "Ghi chú đơn hàng"
+    },
+    "status": {
+      "pending": "Đang chờ",
+      "processing": "Đang xử lý",
+      "shipped": "Đã giao",
+      "delivered": "Đã nhận",
+      "cancelled": "Đã hủy",
+      "refunded": "Hoàn tiền"
+    },
+    "payment_status": {
+      "paid": "Đã thanh toán",
+      "unpaid": "Chưa thanh toán",
+      "refunded": "Đã hoàn tiền"
+    },
+    "actions": {
+      "update_status": "Cập nhật trạng thái",
+      "send_notification": "Gửi thông báo",
+      "print_invoice": "In hóa đơn"
+    }
+  },
+  "users": {
+    "title": "Quản lý người dùng",
+    "user_list": "Danh sách người dùng",
+    "user_details": "Chi tiết người dùng",
+    "fields": {
+      "name": "Tên",
+      "email": "Email",
+      "phone": "Số điện thoại",
+      "address": "Địa chỉ",
+      "role": "Vai trò",
+      "registration_date": "Ngày đăng ký",
+      "last_login": "Lần đăng nhập cuối",
+      "is_active": "Kích hoạt"
+    },
+    "roles": {
+      "admin": "Quản trị viên",
+      "customer": "Khách hàng"
+    },
+    "actions": {
+      "block": "Chặn",
+      "unblock": "Bỏ chặn",
+      "delete": "Xóa",
+      "reset_password": "Đặt lại mật khẩu"
+    }
+  },
+  "settings": {
+    "title": "Cài đặt hệ thống",
+    "general_settings": "Cài đặt chung",
+    "payment_settings": "Cài đặt thanh toán",
+    "shipping_settings": "Cài đặt giao hàng",
+    "email_settings": "Cài đặt email",
+    "notification_settings": "Cài đặt thông báo",
+    "language_settings": "Cài đặt ngôn ngữ",
+    "fields": {
+      "site_name": "Tên website",
+      "site_logo": "Logo website",
+      "site_favicon": "Favicon",
+      "currency": "Tiền tệ",
+      "tax_rate": "Thuế suất",
+      "shipping_fee": "Phí giao hàng",
+      "free_shipping_threshold": "Ngưỡng miễn phí giao hàng",
+      "stripe_api_key": "Stripe API Key",
+      "stripe_secret_key": "Stripe Secret Key",
+      "smtp_host": "SMTP Host",
+      "smtp_port": "SMTP Port",
+      "smtp_user": "SMTP User",
+      "smtp_password": "SMTP Password"
+    },
+    "save_settings": "Lưu cài đặt",
+    "success": "Cài đặt đã được lưu thành công"
+  },
+  "auth": {
+    "login": {
+      "title": "Đăng nhập vào bảng quản trị",
+      "email": "Email",
+      "password": "Mật khẩu",
+      "remember_me": "Ghi nhớ đăng nhập",
+      "forgot_password": "Quên mật khẩu?",
+      "login_button": "Đăng nhập",
+      "error": "Email hoặc mật khẩu không đúng"
+    },
+    "forgot_password": {
+      "title": "Quên mật khẩu",
+      "email": "Email",
+      "submit_button": "Gửi liên kết đặt lại",
+      "success": "Liên kết đặt lại mật khẩu đã được gửi đến email của bạn",
+      "error": "Không thể gửi liên kết đặt lại mật khẩu"
+    },
+    "reset_password": {
+      "title": "Đặt lại mật khẩu",
+      "new_password": "Mật khẩu mới",
+      "confirm_password": "Xác nhận mật khẩu",
+      "submit_button": "Đặt lại mật khẩu",
+      "success": "Mật khẩu đã được đặt lại thành công",
+      "error": "Không thể đặt lại mật khẩu"
+    }
+  },
+  "general": {
+    "search": "Tìm kiếm",
+    "filter": "Lọc",
+    "sort": "Sắp xếp",
+    "view": "Xem",
+    "refresh": "Làm mới",
+    "export": "Xuất",
+    "import": "Nhập",
+    "confirm": "Xác nhận",
+    "cancel": "Hủy",
+    "close": "Đóng",
+    "save": "Lưu",
+    "edit": "Sửa",
+    "delete": "Xóa",
+    "add": "Thêm",
+    "yes": "Có",
+    "no": "Không",
+    "loading": "Đang tải...",
+    "success": "Thành công!",
+    "error": "Lỗi!",
+    "warning": "Cảnh báo!",
+    "info": "Thông tin!"
+  }
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cart Test</title>
+</head>
+<body>
+    <h1>Cart API Test</h1>
+    <button onclick="checkToken()">Check Token</button>
+    <button onclick="testCartAPI()">Test Cart API</button>
+    <button onclick="loginWithGoogle()">Login with Google</button>
+    <div id="result"></div>
+
+    <script>
+        function checkToken() {
+            const token = localStorage.getItem('token');
+            const user = localStorage.getItem('user');
+            document.getElementById('result').innerHTML = `
+                <h3>Token Status:</h3>
+                <p><strong>Token:</strong> ${token ? 'Found' : 'Not found'}</p>
+                <p><strong>Token Value:</strong> ${token || 'None'}</p>
+                <p><strong>User:</strong> ${user || 'Not found'}</p>
+            `;
+        }
+
+        async function testCartAPI() {
+            const token = localStorage.getItem('token');
+            const resultDiv = document.getElementById('result');
+            
+            if (!token) {
+                resultDiv.innerHTML = '<p style="color: red;">No token found. Please login first.</p>';
+                return;
+            }
+
+            try {
+                const response = await fetch('http://localhost:3000/api/v1/cart', {
+                    method: 'GET',
+                    headers: {
+                        'Authorization': `Bearer ${token}`,
+                        'Content-Type': 'application/json'
+                    }
+                });
+
+                const data = await response.json();
+                
+                resultDiv.innerHTML = `
+                    <h3>Cart API Response:</h3>
+                    <p><strong>Status:</strong> ${response.status}</p>
+                    <p><strong>Success:</strong> ${data.success}</p>
+                    <pre>${JSON.stringify(data, null, 2)}</pre>
+                `;
+            } catch (error) {
+                resultDiv.innerHTML = `
+                    <h3>Error:</h3>
+                    <p style="color: red;">${error.message}</p>
+                `;
+            }
+        }
+
+        function loginWithGoogle() {
+            window.location.href = 'http://localhost:3000/api/v1/auth/google';
+        }
+
+        // Auto-check token on page load
+        window.onload = checkToken;
+    </script>
+</body>
+</html>

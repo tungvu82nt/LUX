@@ -1,0 +1,5 @@
+Client ID:
+
+27119501134-d63u0rsc9194tbctr7pa0j2qdic9e2yp.apps.googleusercontent.com
+Client Secret:
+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

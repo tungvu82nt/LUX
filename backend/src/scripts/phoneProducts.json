@@ -1,0 +1,258 @@
+{
+  "categories": [
+    {
+      "name": "Apple",
+      "slug": "apple",
+      "description": "Premium smartphones from Apple with iOS ecosystem",
+      "sortOrder": 1
+    },
+    {
+      "name": "Samsung",
+      "slug": "samsung",
+      "description": "Flagship Android smartphones with cutting-edge technology",
+      "sortOrder": 2
+    },
+    {
+      "name": "Xiaomi",
+      "slug": "xiaomi",
+      "description": "High-performance smartphones with excellent value",
+      "sortOrder": 3
+    },
+    {
+      "name": "OPPO",
+      "slug": "oppo",
+      "description": "Innovative camera phones with fast charging",
+      "sortOrder": 4
+    },
+    {
+      "name": "Honor",
+      "slug": "honor",
+      "description": "Premium mid-range smartphones with flagship features",
+      "sortOrder": 5
+    }
+  ],
+  "products": [
+    {
+      "categorySlug": "apple",
+      "name": "iPhone 15 Pro Max",
+      "slug": "iphone-15-pro-max",
+      "shortDescription": "The ultimate iPhone with A17 Pro chip and titanium design",
+      "description": "iPhone 15 Pro Max features a strong and light titanium design with a textured matte glass back. It also features the Action button, a 48MP Main camera, and A17 Pro for next-level performance. Plus, it's the first iPhone with aerospace-grade titanium.",
+      "price": 29990000,
+      "compareAtPrice": 34990000,
+      "sku": "IP15PM-256-NT",
+      "stock": 25,
+      "isFeatured": true,
+      "specs": {
+        "display": "6.7\" Super Retina XDR",
+        "processor": "A17 Pro",
+        "ram": "8GB",
+        "storage": "256GB",
+        "camera": "48MP + 12MP + 12MP",
+        "battery": "4422mAh",
+        "os": "iOS 17"
+      },
+      "images": [
+        "https://drive.google.com/uc?export=view&id=PLACEHOLDER_IMAGE_ID_1"
+      ]
+    },
+    {
+      "categorySlug": "apple",
+      "name": "iPhone 14 Pro",
+      "slug": "iphone-14-pro",
+      "shortDescription": "Pro camera system with Dynamic Island",
+      "description": "iPhone 14 Pro. Capture incredible detail with a 48MP Main camera. Experience iPhone in a whole new way with Dynamic Island and Always-On display. And get peace of mind with groundbreaking safety features.",
+      "price": 24990000,
+      "compareAtPrice": 27990000,
+      "sku": "IP14P-128-DB",
+      "stock": 30,
+      "isFeatured": true,
+      "specs": {
+        "display": "6.1\" Super Retina XDR",
+        "processor": "A16 Bionic",
+        "ram": "6GB",
+        "storage": "128GB",
+        "camera": "48MP + 12MP + 12MP",
+        "battery": "3200mAh",
+        "os": "iOS 17"
+      },
+      "images": []
+    },
+    {
+      "categorySlug": "samsung",
+      "name": "Samsung Galaxy S24 Ultra",
+      "slug": "samsung-galaxy-s24-ultra",
+      "shortDescription": "Ultimate flagship with S Pen and AI features",
+      "description": "Meet Galaxy S24 Ultra, the ultimate form of Galaxy Ultra with a new titanium exterior and a 17.25cm / 6.8-inch flat display. It's an absolute marvel of design. The legacy of Galaxy Note is alive and well. Write, tap and navigate with precision your fingers wish they had on the new, flat display.",
+      "price": 33990000,
+      "compareAtPrice": 36990000,
+      "sku": "S24U-512-TG",
+      "stock": 20,
+      "isFeatured": true,
+      "specs": {
+        "display": "6.8\" Dynamic AMOLED 2X",
+        "processor": "Snapdragon 8 Gen 3",
+        "ram": "12GB",
+        "storage": "512GB",
+        "camera": "200MP + 50MP + 12MP + 10MP",
+        "battery": "5000mAh",
+        "os": "Android 14"
+      },
+      "images": []
+    },
+    {
+      "categorySlug": "samsung",
+      "name": "Samsung Galaxy Z Fold5",
+      "slug": "samsung-galaxy-z-fold5",
+      "shortDescription": "Foldable flagship with multitasking power",
+      "description": "The thinnest, most symmetrical phone-to-tablet foldable yet. Galaxy Z Fold5 gives you computer-like power and next-level flexibility in your pocket. Unfold it to watch, work and create on a display big enough to feel like a tablet.",
+      "price": 41990000,
+      "compareAtPrice": 44990000,
+      "sku": "ZF5-256-PB",
+      "stock": 15,
+      "isFeatured": true,
+      "specs": {
+        "display": "7.6\" Foldable AMOLED",
+        "processor": "Snapdragon 8 Gen 2",
+        "ram": "12GB",
+        "storage": "256GB",
+        "camera": "50MP + 12MP + 10MP",
+        "battery": "4400mAh",
+        "os": "Android 13"
+      },
+      "images": []
+    },
+    {
+      "categorySlug": "xiaomi",
+      "name": "Xiaomi 14 Pro",
+      "slug": "xiaomi-14-pro",
+      "shortDescription": "Flagship camera phone with Leica optics",
+      "description": "Xiaomi 14 Pro features Leica Summilux lens and Snapdragon 8 Gen 3 processor. Professional photography meets flagship performance with HyperOS.",
+      "price": 24990000,
+      "compareAtPrice": 27990000,
+      "sku": "X14P-512-BK",
+      "stock": 35,
+      "isFeatured": true,
+      "specs": {
+        "display": "6.73\" LTPO AMOLED",
+        "processor": "Snapdragon 8 Gen 3",
+        "ram": "12GB",
+        "storage": "512GB",
+        "camera": "50MP Leica + 50MP + 50MP",
+        "battery": "4880mAh",
+        "os": "HyperOS (Android 14)"
+      },
+      "images": []
+    },
+    {
+      "categorySlug": "xiaomi",
+      "name": "Redmi Note 13 Pro+",
+      "slug": "redmi-note-13-pro-plus",
+      "shortDescription": "Best value flagship killer with 200MP camera",
+      "description": "Redmi Note 13 Pro+ brings flagship features to mid-range segment with 200MP camera, 120W charging, and premium curved display.",
+      "price": 10990000,
+      "compareAtPrice": 12990000,
+      "sku": "RN13P-256-WH",
+      "stock": 50,
+      "isFeatured": false,
+      "specs": {
+        "display": "6.67\" AMOLED 120Hz",
+        "processor": "MediaTek Dimensity 7200",
+        "ram": "12GB",
+        "storage": "256GB",
+        "camera": "200MP + 8MP + 2MP",
+        "battery": "5000mAh",
+        "os": "MIUI 14 (Android 13)"
+      },
+      "images": []
+    },
+    {
+      "categorySlug": "oppo",
+      "name": "OPPO Find X7 Ultra",
+      "slug": "oppo-find-x7-ultra",
+      "shortDescription": "Photography flagship with dual periscope cameras",
+      "description": "OPPO Find X7 Ultra features Hasselblad Camera System with two periscope telephoto lenses and the most advanced mobile imaging technology.",
+      "price": 28990000,
+      "compareAtPrice": 31990000,
+      "sku": "FX7U-512-OB",
+      "stock": 18,
+      "isFeatured": true,
+      "specs": {
+        "display": "6.82\" LTPO AMOLED",
+        "processor": "Snapdragon 8 Gen 3",
+        "ram": "16GB",
+        "storage": "512GB",
+        "camera": "50MP Hasselblad + 50MP + 50MP + 50MP",
+        "battery": "5000mAh",
+        "os": "ColorOS 14 (Android 14)"
+      },
+      "images": []
+    },
+    {
+      "categorySlug": "oppo",
+      "name": "OPPO Reno11 Pro",
+      "slug": "oppo-reno11-pro",
+      "shortDescription": "Portrait master with studio-quality selfies",
+      "description": "OPPO Reno11 Pro specializes in portrait photography with advanced beautification AI and Ultra HDR video capture.",
+      "price": 12990000,
+      "compareAtPrice": 14990000,
+      "sku": "R11P-256-PG",
+      "stock": 40,
+      "isFeatured": false,
+      "specs": {
+        "display": "6.7\" AMOLED 120Hz",
+        "processor": "MediaTek Dimensity 8200",
+        "ram": "12GB",
+        "storage": "256GB",
+        "camera": "50MP + 32MP + 8MP",
+        "battery": "4600mAh",
+        "os": "ColorOS 14 (Android 14)"
+      },
+      "images": []
+    },
+    {
+      "categorySlug": "honor",
+      "name": "Honor Magic6 Pro",
+      "slug": "honor-magic6-pro",
+      "shortDescription": "AI flagship with magical photography",
+      "description": "Honor Magic6 Pro combines AI-powered photography, superior display technology, and flagship performance for the ultimate user experience.",
+      "price": 23990000,
+      "compareAtPrice": 26990000,
+      "sku": "HM6P-512-EG",
+      "stock": 22,
+      "isFeatured": true,
+      "specs": {
+        "display": "6.8\" LTPO AMOLED",
+        "processor": "Snapdragon 8 Gen 3",
+        "ram": "12GB",
+        "storage": "512GB",
+        "camera": "50MP + 180MP + 50MP",
+        "battery": "5600mAh",
+        "os": "MagicOS 8.0 (Android 14)"
+      },
+      "images": []
+    },
+    {
+      "categorySlug": "honor",
+      "name": "Honor 90 Pro",
+      "slug": "honor-90-pro",
+      "shortDescription": "Ultra-thin flagship with eye-comfort display",
+      "description": "Honor 90 Pro features the industry's first 3840Hz PWM dimming for ultimate eye comfort, wrapped in a stunning ultra-slim design.",
+      "price": 11990000,
+      "compareAtPrice": 13990000,
+      "sku": "H90P-256-SS",
+      "stock": 45,
+      "isFeatured": false,
+      "specs": {
+        "display": "6.78\" AMOLED 120Hz",
+        "processor": "Snapdragon 8+ Gen 1",
+        "ram": "12GB",
+        "storage": "256GB",
+        "camera": "200MP + 12MP + 2MP",
+        "battery": "5000mAh",
+        "os": "MagicOS 7.2 (Android 13)"
+      },
+      "images": []
+    }
+  ]
+}

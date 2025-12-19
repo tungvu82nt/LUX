@@ -1,0 +1,39 @@
+import 'dotenv/config';
+import { drizzle } from 'drizzle-orm/postgres-js';
+import postgres from 'postgres';
+import * as fs from 'fs';
+import * as path from 'path';
+import { fileURLToPath } from 'url';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+
+async function runMigration() {
+  const connectionString = process.env.DATABASE_URL;
+  if (!connectionString) {
+    throw new Error('DATABASE_URL not found in environment variables');
+  }
+
+  const client = postgres(connectionString, { max: 1 });
+  const db = drizzle(client);
+
+  try {
+    console.log('🔧 Running cart numeric overflow fix migration...');
+    
+    const migrationSQL = fs.readFileSync(
+      path.join(__dirname, 'drizzle', '0008_fix_cart_numeric_overflow.sql'),
+      'utf8'
+    );
+
+    await client.unsafe(migrationSQL);
+    
+    console.log('✅ Cart numeric overflow fix migration completed successfully!');
+  } catch (error) {
+    console.error('❌ Migration failed:', error);
+    throw error;
+  } finally {
+    await client.end();
+  }
+}
+
+runMigration();
